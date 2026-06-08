@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>END · Educación Física UNAB</title>
+  <meta name="description" content="Simulador de Casos de Reflexión Pedagógica tipo Evaluación Nacional Diagnóstica (END) — Escuela de Ciencias del Deporte, Universidad Andrés Bello.">
+  <meta name="theme-color" content="#003a70">
+  <meta property="og:title" content="Simulador de Casos END · EFI UNAB">
+  <meta property="og:description" content="Genera, evalúa y exporta casos de reflexión pedagógica tipo END para Educación Física y Salud.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8102e'/%3E%3Ctext x='50%25' y='54%25' font-family='Arial,sans-serif' font-size='26' font-weight='900' fill='white' text-anchor='middle' dominant-baseline='middle'%3EEFI%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/unab.css">
+</head>
+<body>
+  <header class="app-header no-print" id="app-header"></header>
+  <main class="app-main" id="app-main">
+    <noscript>
+      <div style="max-width:640px;margin:60px auto;padding:24px;border:1px solid #e2e8f1;border-radius:14px;font-family:sans-serif">
+        <h2 style="color:#003a70">Se requiere JavaScript</h2>
+        <p>Este simulador funciona íntegramente en tu navegador. Activa JavaScript para usarlo.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <!-- Datos y motor -->
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/ui.js"></script>
+  <!-- Render compartido -->
+  <script src="js/rubric.js"></script>
+  <script src="js/doc-render.js"></script>
+  <!-- Módulos (el orden define la navegación) -->
+  <script src="js/mod-dashboard.js"></script>
+  <script src="js/mod-params.js"></script>
+  <script src="js/mod-catalog.js"></script>
+  <script src="js/mod-banco.js"></script>
+  <script src="js/mod-generator.js"></script>
+  <script src="js/mod-rubric.js"></script>
+  <script src="js/mod-files.js"></script>
+  <script src="js/mod-export.js"></script>
+  <!-- App -->
+  <script src="js/app.js"></script>
+</body>
+</html>
